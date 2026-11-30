@@ -8,6 +8,7 @@ This is a (likely incomplete) list of toolboxes dedicated to rERP/TRF analysis o
 | Toolbox     | Maintainer | Published | Updated | Focus on           | Distinguishing features                           | Language
 | ----------- | ----------- | --------- | ----------- | ------------------ | ------------------------------------------------- |----|
 | [Unfold(.jl)](https://github.com/unfoldtoolbox/unfold.jl/) | Ehinger     | 2019      | 2026-09     | rERP, deconv., TRF | Formulas, non-linear splines, Mixed Models, speed | julia, python, matlab
+| [LEA](https://github.com/seunggookim/lea) | Kim | 2022 | 2026-09 | encoding, TRF | Linearised encoding, nested leave-one-stimulus-out CV, grid-search regularisation | matlab, python
 | [naplib-python](https://github.com/naplab/naplib-python) | Mischler | 2023 | 2026-04 | TRF, encoding | STRF/TRF encoding models, neural-acoustic data tools | python
 | [mTRFpy](https://github.com/powerfulbean/mTRFpy)      | Bialas      | 2023      | 2025-10     | TRFs               | (see mTRF)                                        | python
 | [LIMO](https://github.com/LIMO-EEG-Toolbox/limo_tools)        | Pernet      | 2021      | 2025-10     | rERP               | SPM-like, many statistical tests                  | matlab
